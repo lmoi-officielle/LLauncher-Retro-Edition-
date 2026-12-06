@@ -14,7 +14,7 @@ Launcher Android inspiré de **Samsung TouchWiz** des Galaxy S / Galaxy S II / G
 - Balayage vers le haut pour ouvrir le tiroir
 - Appui long sur une app : ajouter à l'accueil, infos, désinstaller
 - Menu (dans le tiroir) : fond d'écran, paramètres, gestion des apps, **log d'erreur**
-- 2 styles : **Galaxy S / SII (TouchWiz 4, bleu)** et **Galaxy SIII (Nature UX, teal)**
+- 2 styles : **Galaxy SII (TouchWiz 4, bleu)** et **Galaxy SIII (Nature UX, teal)**
 - Réglages : changer le thème, réinitialiser la disposition, définir comme launcher par défaut
 - Fonctionne comme launcher HOME (remplaçable depuis les paramètres Android)
 
@@ -49,4 +49,4 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1 -Sdk "C:\Android\Sdk" -Buil
 ## Notes
 - C'est un launcher inspiré TouchWiz (pas une copie binaire du firmware Samsung). Il reproduit l'organisation et le style (dock 5 icônes avec tiroir central, grille, tiroir, horloge, thèmes S2/S3).
 - Pour un rendu encore plus fidèle, vous pouvez remplacer le fond d'écran par un fond TouchWiz d'origine et utiliser un pack d'icônes TouchWiz.
-- En cas de crash : ouvrez l'application **LLauncher Log** (icône séparée) ou allez dans Paramètres > Log d'erreur pour lire la pile d'appels.
+- En cas de crash : allez dans Paramètres > Log d'erreur pour lire la pile d'appels.

@@ -1,6 +1,6 @@
 ﻿# LLauncher (Retro Edition)
 
-Launcher Android inspiré de **Samsung TouchWiz** des Galaxy S / Galaxy S II / Galaxy S III.
+Launcher Android inspiré de **Samsung TouchWiz** des Galaxy S II /  III.
 
 ## APK
 - **Fichier prêt à installer :** `LLauncher-Retro.apk` (signé debug)
